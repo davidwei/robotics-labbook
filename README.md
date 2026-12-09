@@ -1,6 +1,6 @@
 # Robotics Lab Book
 
-A private, durable research record for robotics work done with humans and AI coding agents.
+The public home for robotics project results and previously published lab records. The reusable skills, templates, and installer now live in [MoissanClub/labbook-toolkit](https://github.com/MoissanClub/labbook-toolkit). New private experiment records belong in a separately configured private notebook.
 
 ## Why this exists
 
@@ -45,10 +45,8 @@ The central relationship is:
 
 ## Agent skill
 
-The canonical, agent-independent Lab Book skill is in [skills/labbook/](skills/labbook/).
-
-Start with [skills/labbook/README.md](skills/labbook/README.md) for installation and usage with Codex and Claude Code.
+Install the current Codex or Claude Code skill from the [Labbook Toolkit](https://github.com/MoissanClub/labbook-toolkit#install). The skill files here document the earlier repository layout.
 
 ## Privacy and licensing
 
-This repository is intended to remain private. No license is granted for its contents. Material intentionally promoted to public MoissanClub repositories, articles, datasets, or other publications should receive an appropriate license at publication time.
+This repository contains public project material. Individual publications and linked code or datasets may carry their own licenses. The separate Labbook Toolkit is MIT-licensed.
