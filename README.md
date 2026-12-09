@@ -16,7 +16,7 @@ The lab book therefore optimizes for **learning per hour of physical robot acces
 4. **Share** — turn reviewed work into videos, short posts, demos, and monthly newsletters.
 5. **Publish** — rigorously prepare open-source changes, technical articles, and reproducible results.
 
-See [docs/design.md](docs/design.md) for the design.
+See [docs/design.md](docs/design.md) for the original labbook design and the [Labbook Toolkit overview](https://github.com/MoissanClub/labbook-toolkit#readme) for the current storage design, implemented features, and planned measurement-improvement process.
 
 ## Research indexes and operating synthesis
 
